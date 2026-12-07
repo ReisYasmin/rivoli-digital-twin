@@ -1,0 +1,5 @@
+# Dashboard (tested with Streamlit 1.68; st.components.v1.html is deprecated in newer releases)
+streamlit>=1.20,<=1.68
+pandas>=1.5
+# Only needed for --sumo (SUMO itself must also be installed, see README)
+traci>=1.18

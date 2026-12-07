@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# macOS / editors
+.DS_Store
+__MACOSX/
+.idea/
+.vscode/
+
+# SUMO outputs (regenerated at every --sumo run)
+sumo_network/det_*.xml
+
+# HTML replays written by trace_flow.py
+/demo.html
+/flow_replay.html
+
+# Streamlit local secrets
+.streamlit/secrets.toml
